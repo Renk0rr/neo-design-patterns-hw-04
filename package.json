@@ -1,18 +1,26 @@
 {
-  "compilerOptions": {
-    "target": "ES2020",
-    "module": "commonjs",
-    "outDir": "./dist",
-    "rootDir": "./src",
-    "strict": true,
-    "esModuleInterop": true,
-    "skipLibCheck": true,
-    "forceConsistentCasingInFileNames": true,
-    "types": [
-      "node"
-    ]
+  "name": "neo-design-patterns-hw-04",
+  "version": "1.0.0",
+  "description": "Реалізовані патерни:",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "include": [
-    "src/**/*"
-  ]
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sofiiayarmak/neo-design-patterns-hw-04.git"
+  },
+  "keywords": [],
+  "author": "Sofiia_Yarmak <sophia.yarmak@gmail.com>",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/sofiiayarmak/neo-design-patterns-hw-04/issues"
+  },
+  "homepage": "https://github.com/sofiiayarmak/neo-design-patterns-hw-04#readme",
+  "devDependencies": {
+    "@types/node": "^25.8.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
 }
